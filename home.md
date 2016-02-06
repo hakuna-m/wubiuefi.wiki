@@ -63,7 +63,7 @@ For importing of a MOK key, you can use **MokManager.efi** which should be loade
    * Enroll key from disk
    * Enroll hash from disk    
 
-Note: Some UEFI firmware also provide a built-in function for importing a MOK Key. This is an alternate method if disabling of Secure Boot is not possible.
+Note: Some UEFI firmware also provides a built-in function for importing a MOK Key. This is an alternate method if disabling of Secure Boot is not possible.
  
 ###UEFI32###
 
@@ -71,11 +71,13 @@ Some tablets and notebooks use a 32 bit UEFI with a 64 bit CPU. Wubiuefi detects
 
 ###Fast Startup and Hibernate###
 
-Wubiuefi disables Fast Startup and Hibernate in UEFI mode by using the following Windows command:   
-`powercfg /h off`
+Wubiuefi disables Fast Startup and Hibernate in UEFI mode by using the following Windows command:
+   
+    powercfg /h off
 
 During uninstall it enables it with
-`powercfg /h on`
+
+    powercfg /h on`
 
  
 
