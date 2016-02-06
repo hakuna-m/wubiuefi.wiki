@@ -37,7 +37,7 @@ For importing of a MOK key, you can use **MokManager.efi** which should be loade
  * Error Verification failed(15) access Denied
    * **OK** 
  * Press any key to perform MOK Management
-   * ** ** 
+   * 
  * Perform MOK Management
    * Continue Boot 
    * **Enroll key from disk**
@@ -73,6 +73,7 @@ Some tablets and notebooks use a 32 bit UEFI with a 64 bit CPU. Wubiuefi detects
 
 Wubiuefi disables Fast Startup and Hibernate in UEFI mode by using the following Windows command:   
 `powercfg /h off`
+
 During uninstall it enables it with
 `powercfg /h on`
 
