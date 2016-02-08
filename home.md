@@ -11,6 +11,16 @@ As a result, a lot of users use
   
 All these workarounds are not recommended by Ubuntu fans but some things happen even Ubuntu fans do not want it. So, it was time to create Wubiuefi.
 
+###Releases###
+
+[Wubirelease](https://github.com/hakuna-m/wubiuefi/releases)|[Ubunturelease](http://releases.ubuntu.com)|Additional supported features for newer Windows versions|Additional supported distros in comparison with [offical development](http://bazaar.launchpad.net/~ubuntu-installer/wubi/trunk/view/head:/data/isolist.ini)
+---|---|---|---
+[14043r302](https://github.com/hakuna-m/wubiuefi/releases/tag/14043r302)|[14.04.3](http://releases.ubuntu.com/14.04.3)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.3/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.3/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.3/release)
+[1510r299](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r299)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release)
+[1510r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r302)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
+[1604r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r302)|[16.04 development release](http://cdimage.ubuntu.com/daily-live/current)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/daily-live/current), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/daily-live/current), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/daily-live/current), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/daily-live/current)      
+  
+
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
 ###UEFI###
@@ -77,7 +87,7 @@ Wubiuefi disables Fast Startup and Hibernate in UEFI mode by using the following
 
 During uninstall it enables it with
 
-    powercfg /h on`
+    powercfg /h on
 
  
 
