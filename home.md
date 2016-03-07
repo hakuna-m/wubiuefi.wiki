@@ -2,7 +2,7 @@
 
 ###Introduction###
 
-Wubiuefi is a Windows Installer for Ubuntu and it is a fork of [official Wubi](https://launchpad.net/wubi). There has been a growing number of users who have not been able to install Ubuntu with official versions. In the past the issues of official versions only effected newer UEFI systems but meanwhile the issues effect older systems with legacy BIOS, too.
+Wubiuefi is a Windows Installer for Ubuntu and it is a fork of [official Wubi](https://launchpad.net/wubi). There has been a growing number of users who have not been able to install Ubuntu with official versions. In the past the issues of official versions only affected newer UEFI systems but meanwhile the issues affect older systems with legacy BIOS, too.
 
 As a result, a lot of users use
  * Windows only, 
