@@ -17,9 +17,10 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 ---|---|---|---
 [14043r302](https://github.com/hakuna-m/wubiuefi/releases/tag/14043r302)|[14.04.3](http://releases.ubuntu.com/14.04.3)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.3/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.3/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.3/release)
 [14044r302](https://github.com/hakuna-m/wubiuefi/releases/tag/14044r302)|[14.04.4](http://releases.ubuntu.com/14.04.4)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.4/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.4/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.4/release)
-[1510r299](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r299)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release)
-[1510r303](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r303)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
-[1604r303](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r303)|[16.04 development release](http://cdimage.ubuntu.com/daily-live/current)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/daily-live/current), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/daily-live/current), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/daily-live/current), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/daily-live/current)      
+[1510r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r302)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
+[1510r303](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r303)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
+[1604r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r302)|[16.04 development release](http://cdimage.ubuntu.com/daily-live/current)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/daily-live/current), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/daily-live/current), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/daily-live/current), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/daily-live/current)
+[1604r303](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r303)|[16.04 development release](http://cdimage.ubuntu.com/daily-live/current)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/daily-live/current), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/daily-live/current), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/daily-live/current), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/daily-live/current)      
   
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
@@ -90,6 +91,20 @@ During uninstall it enables it with
 
     powercfg /h on
 
+###Parted 3.2###
+
+Ubuntu has used Parted 3.2 since Ubuntu 14.10. Parted 3.2 has lot of bug fixes and also some changes in behaviour. Unfortunately, one of these changes in behaviour affects Wubi installations. 
+Typical error messages of this issue are:
+
+`Failed to partition the selected disk`
+
+`This probably happened because there are too many (primary) partitions in the partition table.`
+
+`No root file system is defined`
+
+Wubiuefi has two different solutions for this issue. The first solution is a workaround which uses an old version of Parted from Ubuntu 14.04 (=Parted 2.3). The second solution is to consider the new behaviour of Parted 3.2. All versions which use the second solution are marked with [Parted 3.2](#parted-32).
+
+Note: Parted is not a Windows program and does not use Windows driver. So it is still possible that the view of Parted 3.2 differs from the Windows view of your partitions and this may cause problems.    
  
 
 
