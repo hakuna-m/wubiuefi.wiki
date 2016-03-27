@@ -105,7 +105,7 @@ Typische Fehlermeldungen für dieses Problem sind:
 
 Wubiuefi hat zwei verschiedene Lösungen für dieses Problem. Die erste Lösung verwendet weiterhin die alte Version von Parted aus Ubuntu 14.04 (=Parted 2.3), während die zweite Lösung das neue Verhalten von Parted 3.2 berücksichtigt. Alle Versionen, die die zweite Lösung verwenden, sind mit [Parted 3.2](#parted-32) gekennzeichnet.
 
-Hinweis: Parted ist kein Windowsprogramm und es verwendet auch keine Windowstreiber. Deshalb ist es immer noch möglich, dass sich die Windowssicht der Partitionen von der Sicht von Parted 3.2 unterscheidet und das kann Probleme verursachen.
+Hinweis: Parted ist kein Windowsprogramm und es verwendet auch keine Windowstreiber. Deshalb ist es immer noch möglich, dass sich die Windowssicht der Partitionen von der Sicht von Parted 3.2 unterscheidet und es deswegen weiterhin Probleme gibt.
 
 
 
