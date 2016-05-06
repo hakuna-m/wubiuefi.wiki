@@ -42,36 +42,11 @@ Ubuntu unterstützt Secure Boot und Wubiuefi verwendet **shimx64.efi**, welches 
 
 Deshalb signiert Wubiuefi ein angepasstes **grubx64.efi** mit einem MOK-Schlüssel. Wenn dieser MOK-Schlüssel, der sich in der .cer-Datei im Ordner **\EFI\ubuntu\wubildr** befindet, importiert wird, kann **grubx64.efi** mit Secure Boot verwendet werden.
 
-Zum Importieren des MOK-Schlüssels, kann **MokManager.efi** verwendet werden, welches standardmäßig geladen werden sollte, wenn **shimx64.efi** zu **grubx64.efi** keinen passenden Schlüssel in der UEFI-Firmware findet. Wenn eine  blaue Bildschirmmaske des MokManagers erscheint, kann die folgende Anleitung verwendet werden. Ausgewählt, werden jeweils die fettmarkierten Optionen:
- 
- * Error Verification failed(15) access Denied
-   * **OK** 
- * Press any key to perform MOK Management
-   * **(eine beliebige Taste drücken)**
- * Perform MOK Management
-   * Continue Boot 
-   * **Enroll key from disk**
-   * Enroll hash from disk
- * Select key
-   * **Acpi (.......)** 
- * Select key
-   * **EFI/**
- * Select key
-   * **ubuntu/**
- * Select key
-   * **wubildr/**
- * Select key
-   * **hakunamatata_wubi.cer**
- * Enroll MOK
-   * View Key 0
-   * **Continue**
- * Enroll the key(s)?
-   * No
-   * **Yes** 
- * Perform MOK Management 
-   * **Continue Boot**  
-   * Enroll key from disk
-   * Enroll hash from disk    
+Zum Importieren des MOK-Schlüssels, kann **MokManager.efi** verwendet werden, welches standardmäßig geladen werden sollte, wenn **shimx64.efi** zu **grubx64.efi** keinen passenden Schlüssel in der UEFI-Firmware findet. Wenn diese  blaue Bildschirmmaske des MokManagers erscheint ...
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Error.png)
+
+...kann die Anleitung ["Importieren eines MOKs"](MOKManager_de#importieren-eines-moks) verwendet werden.
 
 Hinweis: In einigen UEFIs gibt es bereits eine mitgelieferte Funktion für das Importieren von MOK-Schlüssel. Dies ist eine alternative Methode, wenn die Deaktivierung von Secure Boot ebenfalls nicht funktioniert.
  
