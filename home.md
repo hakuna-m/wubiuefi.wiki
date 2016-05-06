@@ -40,38 +40,13 @@ Wubiuefi uses like a standard Ubuntu installation **shimx64.efi** and **grubx64.
 
 Ubuntu supports Secure Boot and Wubiuefi uses **shimx64.efi** which is signed by Microsoft and allows loading of files signed by Canonical. Unfortunately, it is not possible to use **grubx64.efi** signed by Canonical because it does not contain NTFS module which is needed for access of a NTFS formatted Windows partition during boot. 
 
-So Wubiuefi signs a customized **grubx64.efi** by a Mok key. If you import the MOK key located in **\EFI\ubuntu\wubildr** (.cer file) you can use **grubx64.efi** with Secure Boot.
+So Wubiuefi signs a customized **grubx64.efi** by a MOK (Machine Owner Key). If you import the MOK located in **\EFI\ubuntu\wubildr** (.cer file) you can use **grubx64.efi** with Secure Boot.
 
-For importing of a MOK key, you can use **MokManager.efi** which should be loaded by default, if **shimx64.efi** finds a **grubx64.efi** with no matching key in UEFI firmware. If you see a blue screen of the MokManager, you can use the following guide, selecting the bold items.
+For importing of a MOK, you can use **MokManager.efi** which should be loaded by default, if **shimx64.efi** finds a **grubx64.efi** with no matching key in UEFI firmware. If you see that blue screen of the MokManager
 
- * Error Verification failed(15) access Denied
-   * **OK** 
- * Press any key to perform MOK Management
-   * 
- * Perform MOK Management
-   * Continue Boot 
-   * **Enroll key from disk**
-   * Enroll hash from disk
- * Select key
-   * **Acpi (.......)** 
- * Select key
-   * **EFI/**
- * Select key
-   * **ubuntu/**
- * Select key
-   * **wubildr/**
- * Select key
-   * **hakunamatata_wubi.cer**
- * Enroll MOK
-   * View Key 0
-   * **Continue**
- * Enroll the key(s)?
-   * No
-   * **Yes** 
- * Perform MOK Management 
-   * **Continue Boot**  
-   * Enroll key from disk
-   * Enroll hash from disk    
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Error.png)
+
+you can follow the chapter ["Import a MOK"](MOKManager#import-a-mok) 
 
 Note: Some UEFI firmware also provides a built-in function for importing a MOK Key. This is an alternate method if disabling of Secure Boot is not possible.
  
