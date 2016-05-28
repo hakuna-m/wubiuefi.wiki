@@ -20,6 +20,7 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 [1510r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r302)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
 [1510r306](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r306)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
 [1604r305](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r305)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release)
+[1604r308 pre-release](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r308)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release), [various distros/versions](#various-distrosversions)
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
@@ -79,6 +80,27 @@ Wubiuefi has two different solutions for this issue. The first solution is a wor
 
 Note: Parted is not a Windows program and does not use Windows driver. So it is still possible that the view of Parted 3.2 differs from the Windows view of your partitions and this may cause problems.    
  
+###Various distros/versions###
+
+In a lot of cases it is very helpful to select desktop environments for a specific distro and a specific version. 
+So it is possible to check an existing local ISO or DVD and to download the matching distro and version if needed.
+
+But on the other hand, it is also helpful to have general Wubiuefi configurations for the [latest development release](http://cdimage.ubuntu.com/daily-live/current), 
+[older supported LTS releases](http://releases.ubuntu.com/precise) or a customized Ubuntu based distro. 
+
+Therefore, Wubiuefi provides Wubi desktop enviroments which do not check a specific distro name or version number.
+But they still check required files as shown in the following table:
+
+Wubi | Wubi EFI | Wubi MD5
+---|---|---
+.disk/info | .disk/info | .disk/info
+casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz
+casper/initrd.lz | casper/initrd.lz | casper/initrd.lz
+casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
+md5sum.txt | md5sum.txt | **MD5SUMS**
+
+Additionaly, Wubiuefi needs compatible versions of some packages to work. Mainly, that relates to [ubiquity](http://packages.ubuntu.com/ubiquity) in folder **/pool/main/u/ubiquity** and [lupin-support](http://packages.ubuntu.com/lupin-support) in folder 
+**/pool/main/l/lupin**.
 
 
 
