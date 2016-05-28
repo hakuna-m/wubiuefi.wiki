@@ -88,7 +88,7 @@ In vielen Fällen ist es sehr hilfreich Desktop-Umgebungen für eine bestimmte D
 
 Aber auf der anderen Seite ist es auch hilfreich, allgemeine Wubiuefi-Konfigurationen für die [aktuelle Entwicklungsversion](http://cdimage.ubuntu.com/daily-live/current), [ältere unterstützte LTS Versionen](http://releases.ubuntu.com/precise) oder eine auf Ubuntu basierende, angepasste Distribution zu haben.
 
-Daher stellt Wubiuefi Wubi-Desktop-Umgebungen zur Verfügung, die keine Distronamen oder Versionsnummern prüft. Weiterhin werden aber benötigte Dateien geprüft - wie in der folgenden Tabelle dargestellt:
+Daher stellt Wubiuefi Wubi-Desktop-Umgebungen zur Verfügung, die keine Distronamen oder Versionsnummern prüfen. Weiterhin werden aber benötigte Dateien geprüft - wie in der folgenden Tabelle dargestellt:
 
 Wubi | Wubi EFI | Wubi MD5
 ---|---|---
