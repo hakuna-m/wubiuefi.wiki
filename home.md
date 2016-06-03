@@ -88,7 +88,7 @@ So it is possible to check an existing local ISO or DVD and to download the matc
 But on the other hand, it is also helpful to have general Wubiuefi configurations for the [latest development release](http://cdimage.ubuntu.com/daily-live/current), 
 [older supported LTS releases](http://releases.ubuntu.com/precise) or a customized Ubuntu based distro. 
 
-Therefore, Wubiuefi provides Wubi desktop enviroments which do not check a specific distro name or version number.
+Therefore, Wubiuefi provides Wubi desktop environments which do not check a specific distro name or version number.
 But they still check required files as shown in the following table:
 
 Wubi | Wubi EFI | Wubi MD5 | Wubi gz
