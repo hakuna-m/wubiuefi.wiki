@@ -20,7 +20,7 @@ Das wird natürlich alles von Ubuntu-Fans nicht empfohlen, aber es passieren auc
 [1510r302](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r302)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
 [1510r306](https://github.com/hakuna-m/wubiuefi/releases/tag/1510r306)|[15.10](http://releases.ubuntu.com/15.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/15.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/15.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/15.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/15.10/release)
 [1604r305](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r305)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release)
-[1604r309 Vorabversion](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r309)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
+[1604r310 Vorabversion](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r310)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
  
 Bei Verwendung dieser Wubiversionen können bestehende deutschsprachige Anleitungen wie z.B.: bei [ubuntuusers.de](https://wiki.ubuntuusers.de/Wubi) oder [ubuntu-forum.de](http://wiki.ubuntu-forum.de/index.php?title=Installation/Wubi) verwendet werden. Aber es werden nun zusätzliche Funktionen unterstützt, die auch Änderungen mit sich bringen, die in den nächsten Abschnitten beschrieben werden. Mit "Wubiuefi" werden dort die neuen Versionen dieses Projekts bezeichnet.
 
@@ -90,13 +90,13 @@ Aber auf der anderen Seite ist es auch hilfreich, allgemeine Wubiuefi-Konfigurat
 
 Daher stellt Wubiuefi Wubi-Desktop-Umgebungen zur Verfügung, die keine Distronamen oder Versionsnummern prüfen. Weiterhin werden aber benötigte Dateien geprüft - wie in der folgenden Tabelle dargestellt:
 
-Wubi | Wubi EFI | Wubi MD5 | Wubi gz
----|---|---|---
-.disk/info | .disk/info | .disk/info | .disk/info
-casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz (32 Bit) - casper/vmlinuz.efi (64 Bit)
-casper/initrd.lz | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz**
-casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
-md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt
+Wubi | Wubi EFI | Wubi MD5 | Wubi gz | Wubi SHA256
+---|---|---|---|---
+.disk/info | .disk/info | .disk/info | .disk/info | .disk/info
+casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz (32 Bit) - **casper/vmlinuz.efi** (64 Bit) | casper/vmlinuz
+casper/initrd.lz | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | casper/initrd.lz
+casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
+md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Zusätzlich benötigt Wubiuefi kompatible Versionen einiger Pakete, damit eine Installation funktioniert. Vor allem bezieht sich das auf [ubiquity](http://packages.ubuntu.com/ubiquity) im Ordner **/pool/main/u/ubiquity** und [lupin-support](http://packages.ubuntu.com/lupin-support) im Ordner **/pool/main/l/lupin**.
 
