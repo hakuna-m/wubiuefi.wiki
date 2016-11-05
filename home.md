@@ -19,7 +19,7 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 [1604r305](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r305)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release)
 [1604r310](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r310)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release), [various distros/versions](#various-distrosversions)
 [16041r311](https://github.com/hakuna-m/wubiuefi/releases/tag/16041r311)|[16.04.1](http://releases.ubuntu.com/16.04.1)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.1/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.1/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.1/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.1/release), [various distros/versions](#various-distrosversions)
-[1610r316](https://github.com/hakuna-m/wubiuefi/releases/tag/1610r316)|[16.10](http://releases.ubuntu.com/16.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.10/release), [various distros/versions](#various-distrosversions)
+[1610r317](https://github.com/hakuna-m/wubiuefi/releases/tag/1610r317)|[16.10](http://releases.ubuntu.com/16.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.10/release), [various distros/versions](#various-distrosversions)
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
@@ -83,6 +83,14 @@ Note: Parted is not a Windows program and does not use Windows driver. So it is 
 
 Some tablets and notebooks use eMMCs(=embedded Multimedia Cards) instead of HDs or SSDs. Wubiuefi supports special MMC device names like **/dev/mmcblk0** to avoid
  
+`No root file system is defined`
+
+error.
+
+###NVMe###
+
+Some devices - especially SSDs - use NVMe (=Non-Volatile Memory Express). Wubiuefi also supports special names for NVMe devices like **/dev/nvme0n1** to avoid
+
 `No root file system is defined`
 
 error.    
