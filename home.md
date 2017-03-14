@@ -1,6 +1,6 @@
-#Wubiuefi#
+# Wubiuefi
 
-###Introduction###
+### Introduction
 
 Wubiuefi is a Windows Installer for Ubuntu and it is a fork of [official Wubi](https://launchpad.net/wubi). There has been a growing number of users who have not been able to install Ubuntu with official versions. In the past the issues of official versions only affected newer UEFI systems but meanwhile the issues affect older systems with legacy BIOS, too.
 
@@ -11,7 +11,7 @@ As a result, a lot of users use
   
 All these workarounds are not recommended by Ubuntu fans but some things happen even Ubuntu fans do not want it. So, it was time to create Wubiuefi.
 
-###Releases###
+### Releases
 
 [Wubirelease](https://github.com/hakuna-m/wubiuefi/releases)|[Ubunturelease](http://releases.ubuntu.com)|Additional supported features for newer Windows versions|Additional supported distros in comparison with [offical development](http://bazaar.launchpad.net/~ubuntu-installer/wubi/trunk/view/head:/data/isolist.ini)
 ---|---|---|---
@@ -24,7 +24,7 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
-###UEFI###
+### UEFI
 
 Newer Windows systems are installed in UEFI mode by default. Unfortunately, in UEFI mode Microsoft has blocked some boot loader running it from Windows boot menu. A typical Windows error for this issue is
 
@@ -37,7 +37,7 @@ The new location for the Ubuntu entry is the UEFI boot menu. This menu is part o
 
 Wubiuefi uses like a standard Ubuntu installation **shimx64.efi** and **grubx64.efi**. **shimx64.efi** is the one from a standard Ubuntu installation. It loads **grubx64.efi** if there is no Secure Boot problem. **grubx64.efi** is a customized GRUB 2 loader which is similar to **\ubuntu\winboot\wubildr** of the old boot loader for legacy BIOS. 
 
-###Secure Boot###
+### Secure Boot
 
 Ubuntu supports Secure Boot and Wubiuefi uses **shimx64.efi** which is signed by Microsoft and allows loading of files signed by Canonical. Unfortunately, it is not possible to use **grubx64.efi** signed by Canonical because it does not contain NTFS module which is needed for access of a NTFS formatted Windows partition during boot. 
 
@@ -51,11 +51,11 @@ you can follow the chapter ["Import a MOK"](MOKManager#import-a-mok)
 
 Note: Some UEFI firmware also provides a built-in function for importing a MOK Key. This is an alternate method if disabling of Secure Boot is not possible.
  
-###UEFI32###
+### UEFI32
 
 Some tablets and notebooks use a 32 bit UEFI with a 64 bit CPU. Wubiuefi detects a 32 bit UEFI and installs a 32 bit EFI boot loader named **grubia32.efi**. It is also signed by a MOK key but currently, Wubiuefi has no signed 32 bit MokManager for importing this key.
 
-###Fast Startup and Hibernate###
+### Fast Startup and Hibernate
 
 Wubiuefi disables Fast Startup and Hibernate in UEFI mode by using the following Windows command:
    
@@ -65,7 +65,7 @@ During uninstall it enables it with
 
     powercfg /h on
 
-###Parted 3.2###
+### Parted 3.2
 
 Ubuntu has used Parted 3.2 since Ubuntu 14.10. Parted 3.2 has lot of bug fixes and also some changes in behaviour. Unfortunately, one of these changes in behaviour affects Wubi installations. 
 Typical error messages of this issue are:
@@ -80,7 +80,7 @@ Wubiuefi has two different solutions for this issue. The first solution is a wor
 
 Note: Parted is not a Windows program and does not use Windows driver. So it is still possible that the view of Parted 3.2 differs from the Windows view of your partitions and this may cause problems.
 
-###eMMC###
+### eMMC
 
 Some tablets and notebooks use eMMCs(=embedded Multimedia Cards) instead of HDs or SSDs. Wubiuefi supports special MMC device names like **/dev/mmcblk0** to avoid
  
@@ -88,7 +88,7 @@ Some tablets and notebooks use eMMCs(=embedded Multimedia Cards) instead of HDs 
 
 error.
 
-###NVMe###
+### NVMe
 
 Some devices - especially SSDs - use NVMe (=Non-Volatile Memory Express). Wubiuefi also supports special names for NVMe devices like **/dev/nvme0n1** to avoid
 
@@ -96,7 +96,7 @@ Some devices - especially SSDs - use NVMe (=Non-Volatile Memory Express). Wubiue
 
 error.    
  
-###Various distros/versions###
+### Various distros/versions
 
 In a lot of cases it is very helpful to select desktop environments for a specific distro and a specific version. 
 So it is possible to check an existing local ISO or DVD and to download the matching distro and version if needed.
@@ -117,7 +117,3 @@ md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Additionaly, Wubiuefi needs compatible versions of some packages to work. Mainly, that relates to [ubiquity](http://packages.ubuntu.com/ubiquity) in folder **/pool/main/u/ubiquity** and [lupin-support](http://packages.ubuntu.com/lupin-support) in folder 
 **/pool/main/l/lupin**.
-
-
-
-     
