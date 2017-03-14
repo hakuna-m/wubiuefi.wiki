@@ -1,6 +1,6 @@
-#Wubiuefi#
+# Wubiuefi
 
-###Einleitung###
+### Einleitung
 
 Wubiuefi ist ein Windows-Installationsprogramm für Ubuntu und eine Weiterentwicklung des [offiziellen Wubis](https://launchpad.net/wubi). Eine stetig wachsende Zahl an Anwendern konnte Ubuntu mit den offiziellen Wubi-Versionen nicht mehr installieren. Waren es anfangs nur Probleme auf neuen UEFI-Systemen, sind mittlerweile auch ältere Systeme mit traditionellen BIOS betroffen.
 
@@ -11,7 +11,7 @@ Das Ergebnis war, dass viele Anwender
   
 Das wird natürlich alles von Ubuntu-Fans nicht empfohlen, aber es passieren auch Dinge, auf die Ubuntu-Fans keinen Einfluss haben. Deshalb war es an der Zeit Wubiuefi zum Leben zu erwecken.
 
-###Versionen###
+### Versionen
 
 [Wubiversion](https://github.com/hakuna-m/wubiuefi/releases)|[Ubuntuversion](http://releases.ubuntu.com)|Zusätzliche Unterstützung für neue Windows-Versionen|Zusätzlich unterstützte Distros im Vergleich zur [offiziellen Entwicklung](http://bazaar.launchpad.net/~ubuntu-installer/wubi/trunk/view/head:/data/isolist.ini)
 ---|---|---|---
@@ -24,7 +24,7 @@ Das wird natürlich alles von Ubuntu-Fans nicht empfohlen, aber es passieren auc
  
 Bei Verwendung dieser Wubiversionen können bestehende deutschsprachige Anleitungen wie z.B.: bei [ubuntuusers.de](https://wiki.ubuntuusers.de/Wubi) oder [ubuntu-forum.de](http://wiki.ubuntu-forum.de/index.php?title=Installation/Wubi) verwendet werden. Aber es werden nun zusätzliche Funktionen unterstützt, die auch Änderungen mit sich bringen, die in den nächsten Abschnitten beschrieben werden. Mit "Wubiuefi" werden dort die neuen Versionen dieses Projekts bezeichnet.
 
-###UEFI###
+### UEFI
 
 Neuere Windowssysteme sind standardmäßig im UEFI-Modus installiert. Leider hat Microsoft im UEFI-Modus einige Bootloader gesperrt, die aus dem Windowsmenü gestartet werden. Eine typische Fehlermeldung dafür ist:
 
@@ -37,7 +37,7 @@ Der neue Ort für den Ubuntu-Eintrag ist das UEFI-Bootmenü. Dieses Menü ist Te
 
 Wubiuefi verwendet wie eine Standardinstallation **shimx64.efi** und **grubx64.efi**. **shimx64.efi** ist jenes aus einer Ubuntu-Standardinstallation. Es lädt **grubx64.efi**, falls kein Secure Boot existiert. **grubx64.efi** ist ein angepasster GRUB2-Bootloader, der **\ubuntu\winboot\wubildr** aus dem alten Bootloader für das traditionelle BIOS entspricht.
 
-###Secure Boot###
+### Secure Boot
 
 Ubuntu unterstützt Secure Boot und Wubiuefi verwendet **shimx64.efi**, welches von Microsoft signiert wurde und von Canonical signierte Dateien lädt. Leider ist es nicht möglich **grubx64.efi**, das von Canonical signiert wurde, zu verwenden, da es kein NTFS-Modul beinhaltet, welches für den Zugriff auf NTFS-formatierte Windows-Partitionen während des Hochfahrens benötigt wird. 
 
@@ -51,11 +51,11 @@ Zum Importieren des MOK-Schlüssels, kann **MokManager.efi** verwendet werden, w
 
 Hinweis: In einigen UEFIs gibt es bereits eine mitgelieferte Funktion für das Importieren von MOK-Schlüssel. Dies ist eine alternative Methode, wenn die Deaktivierung von Secure Boot ebenfalls nicht funktioniert.
  
-###UEFI32###
+### UEFI32
 
 Einige Tablets und Notebooks verwenden ein 32-Bit-UEFI mit einem 64-Bit-Prozessor. Wubiuefi erkennt ein 32-Bit-UEFI und installiert einen 32-Bit-Bootloader, der die Bezeichnung **grubia32.efi** hat. Dieser ist ebenfalls signiert, aber derzeit installiert Wubiuefi keinen 32-Bit-MokManager, mit dem ein Importieren dieses Schlüssels möglich wäre. 
 
-###Schnellstart und Ruhezustand###
+### Schnellstart und Ruhezustand
 
 Wubiuefi deaktiviert die Energieoptionen Schnellstart und Ruhezustand im UEFI-Modus unter Verwendung des folgenden Windowsbefehls:
    
@@ -67,7 +67,7 @@ Während der Deinstallation wird dies mit
 
 wieder aufgehoben.
 
-###Parted 3.2###
+### Parted 3.2
 
 Ubuntu verwendet Parted 3.2 seit Ubuntu 14.10. Parted 3.2 beinhaltet viele Fehlerkorrekturen und auch einige Änderungen im Programmverhalten. Leider hat eine dieser Änderungen im Programmverhalten auch Auswirkungen auf Wubi-Installationen.
 Typische Fehlermeldungen für dieses Problem sind:
@@ -82,7 +82,7 @@ Wubiuefi hat zwei verschiedene Lösungen für dieses Problem. Die erste Lösung 
 
 Hinweis: Parted ist kein Windowsprogramm und es verwendet auch keine Windowstreiber. Deshalb ist es immer noch möglich, dass sich die Windowssicht der Partitionen von der Sicht von Parted 3.2 unterscheidet und es deswegen weiterhin Probleme gibt.
 
-###eMMC###
+### eMMC
 
 Einige Tablets und Notebooks verwenden eingebaute eMMCs(=embedded Multimedia Cards) statt HDs oder SSDs. Wubiuefi unterstützt spezielle MMC Gerätenamen wie **/dev/mmcblk0**. Damit wird ein Grund für die Fehlermeldung 
 
@@ -90,7 +90,7 @@ Einige Tablets und Notebooks verwenden eingebaute eMMCs(=embedded Multimedia Car
 
 vermieden.
 
-###NVMe###
+### NVMe
 
 Einige Speichergeräte - speziell SSDs - verwenden NVMe (=Non-Volatile Memory Express). Wubiuefi unterstützt spezielle Gerätenamen wie **/dev/nvme0n1**. Damit wird ein weiterer Grund für die Fehlermeldung  
 
@@ -98,7 +98,7 @@ Einige Speichergeräte - speziell SSDs - verwenden NVMe (=Non-Volatile Memory Ex
 
 vermieden.  
 
-###Verschiedene Distros/Versionen###
+### Verschiedene Distros/Versionen
 
 In vielen Fällen ist es sehr hilfreich Desktop-Umgebungen für eine bestimmte Distribution und einer bestimmten Version auszuwählen. So ist es möglich, eine bestehende lokale ISO oder DVD zu überprüfen und die passende Distribution und Version herunterzuladen, falls nötig.
 
@@ -115,7 +115,3 @@ casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squa
 md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Zusätzlich benötigt Wubiuefi kompatible Versionen einiger Pakete, damit eine Installation funktioniert. Vor allem bezieht sich das auf [ubiquity](http://packages.ubuntu.com/ubiquity) im Ordner **/pool/main/u/ubiquity** und [lupin-support](http://packages.ubuntu.com/lupin-support) im Ordner **/pool/main/l/lupin**.
-
-
-
-
