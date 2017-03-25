@@ -16,11 +16,9 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 [Wubirelease](https://github.com/hakuna-m/wubiuefi/releases)|[Ubunturelease](http://releases.ubuntu.com)|Additional supported features for newer Windows versions|Additional supported distros in comparison with [offical development](http://bazaar.launchpad.net/~ubuntu-installer/wubi/trunk/view/head:/data/isolist.ini)
 ---|---|---|---
 [14045r310](https://github.com/hakuna-m/wubiuefi/releases/tag/14045r310)|[14.04.5](http://releases.ubuntu.com/14.04.5)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.5/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.5/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.5/release), [various distros/versions](#various-distrosversions)
-[1604r305](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r305)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release)
-[1604r310](https://github.com/hakuna-m/wubiuefi/releases/tag/1604r310)|[16.04](http://releases.ubuntu.com/16.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04/release), [various distros/versions](#various-distrosversions)
-[16041r311](https://github.com/hakuna-m/wubiuefi/releases/tag/16041r311)|[16.04.1](http://releases.ubuntu.com/16.04.1)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.1/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.1/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.1/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.1/release), [various distros/versions](#various-distrosversions)
-[16042r319](https://github.com/hakuna-m/wubiuefi/releases/tag/16042r319)|[16.04.2](http://releases.ubuntu.com/16.04.2)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.2/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.2/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.2/release), [various distros/versions](#various-distrosversions) incl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
-[1610r319](https://github.com/hakuna-m/wubiuefi/releases/tag/1610r319)|[16.10](http://releases.ubuntu.com/16.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.10/release), [various distros/versions](#various-distrosversions) incl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
+[16042r319](https://github.com/hakuna-m/wubiuefi/releases/tag/16042r319)|[16.04.2](http://releases.ubuntu.com/16.04.2)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.2/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.2/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.2/release), [various distros/versions](#various-distrosversions) incl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
+[1610r319](https://github.com/hakuna-m/wubiuefi/releases/tag/1610r319)|[16.10](http://releases.ubuntu.com/16.10)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.10/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.10/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.10/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.10/release), [various distros/versions](#various-distrosversions) incl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
+[1704r321 pre-release](https://github.com/hakuna-m/wubiuefi/releases/tag/1704r321)|[17.04 Daily Build](http://cdimage.ubuntu.com/daily-live/current)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/daily-live/current), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/daily-live/current), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/daily-live/current), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/daily-live/current), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/daily-live/current), [various distros/versions](#various-distrosversions)
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
@@ -43,7 +41,7 @@ Ubuntu supports Secure Boot and Wubiuefi uses **shimx64.efi** which is signed by
 
 So Wubiuefi signs a customized **grubx64.efi** by a MOK (Machine Owner Key). If you import the MOK located in **\EFI\ubuntu\wubildr** (.cer file) you can use **grubx64.efi** with Secure Boot.
 
-For importing of a MOK, you can use **MokManager.efi** which should be loaded by default, if **shimx64.efi** finds a **grubx64.efi** with no matching key in UEFI firmware. If you see that blue screen of the MokManager
+For importing of a MOK, you can use **MokManager.efi** or **mmx64.efi** which should be loaded by default, if **shimx64.efi** finds a **grubx64.efi** with no matching key in UEFI firmware. If you see that blue screen of the MokManager
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Error.png)
 
@@ -94,7 +92,11 @@ Some devices - especially SSDs - use NVMe (=Non-Volatile Memory Express). Wubiue
 
 `No root file system is defined`
 
-error.    
+error.
+
+### Lupin-support
+
+Some distros/versions do not provide package [lupin-support](http://packages.ubuntu.com/lupin-support) on ISO. The package is mainly needed to redirect the boot loader to the Wubi disk(s). So Wubiuefi adds that package if it is not available on ISO to avoid problems for offline installations.     
  
 ### Various distros/versions
 
@@ -115,5 +117,8 @@ casper/initrd.lz | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | 
 casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
 md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
-Additionaly, Wubiuefi needs compatible versions of some packages to work. Mainly, that relates to [ubiquity](http://packages.ubuntu.com/ubiquity) in folder **/pool/main/u/ubiquity** and [lupin-support](http://packages.ubuntu.com/lupin-support) in folder 
-**/pool/main/l/lupin**.
+Additionaly, Wubiuefi needs compatible versions of some packages to work. Mainly, that relates to [ubiquity](http://packages.ubuntu.com/ubiquity).
+
+
+
+
