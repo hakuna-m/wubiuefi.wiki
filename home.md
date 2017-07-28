@@ -17,7 +17,7 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 ---|---|---|---
 [14045r310](https://github.com/hakuna-m/wubiuefi/releases/tag/14045r310)|[14.04.5 LTS](http://releases.ubuntu.com/14.04.5)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.5/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.5/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.5/release), [various distros/versions](#various-distrosversions)
 [16042r319](https://github.com/hakuna-m/wubiuefi/releases/tag/16042r319)|[16.04.2 LTS](http://releases.ubuntu.com/16.04.2)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.2/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.2/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.2/release), [various distros/versions](#various-distrosversions) incl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
-[1704r321](https://github.com/hakuna-m/wubiuefi/releases/tag/1704r321)|[17.04](http://releases.ubuntu.com/17.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/17.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/17.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/17.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/17.04/release), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/releases/17.04/release), [various distros/versions](#various-distrosversions)
+[1704r322](https://github.com/hakuna-m/wubiuefi/releases/tag/1704r322)|[17.04](http://releases.ubuntu.com/17.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/17.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/17.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/17.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/17.04/release), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/releases/17.04/release), [various distros/versions](#various-distrosversions)
 
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide) but there are some new features which are described in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
@@ -118,6 +118,13 @@ md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Additionaly, Wubiuefi needs compatible versions of some packages to work. Mainly, that relates to [ubiquity](http://packages.ubuntu.com/ubiquity).
 
+### 30GB+
 
+Wubiuefi provides an installation size greater than 30GB. Installation sizes are selectable in 1GB steps up to 32GB.
+Sizes over 32GB are 64GB, 128GB, 256GB and 512GB. But it is possible to create other sizes with parameter `--size`. e.g.
+
+`wubi1704r322.exe --size=120000`
+
+sets an installation size of 120GB for wubi1704r322.exe
 
 
