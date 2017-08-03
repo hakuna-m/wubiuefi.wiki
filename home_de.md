@@ -17,6 +17,7 @@ Das wird natürlich alles von Ubuntu-Fans nicht empfohlen, aber es passieren auc
 ---|---|---|---
 [14045r310](https://github.com/hakuna-m/wubiuefi/releases/tag/14045r310)|[14.04.5 LTS](http://releases.ubuntu.com/14.04.5)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.5/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.5/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.5/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
 [16042r319](https://github.com/hakuna-m/wubiuefi/releases/tag/16042r319)|[16.04.2 LTS](http://releases.ubuntu.com/16.04.2)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.2/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.2/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.2/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.2/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen) inkl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
+[16043r322](https://github.com/hakuna-m/wubiuefi/releases/tag/16043r322)|[16.04.3 LTS](http://releases.ubuntu.com/16.04.3)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.3/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.3/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.3/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.3/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen) inkl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
 [1704r322](https://github.com/hakuna-m/wubiuefi/releases/tag/1704r322)|[17.04](http://releases.ubuntu.com/17.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/17.04/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/17.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/17.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/17.04/release), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/releases/17.04/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
  
 Bei Verwendung dieser Wubiversionen können bestehende deutschsprachige Anleitungen wie z.B.: bei [ubuntuusers.de](https://wiki.ubuntuusers.de/Wubi) oder [ubuntu-forum.de](http://wiki.ubuntu-forum.de/index.php?title=Installation/Wubi) verwendet werden. Aber es werden nun zusätzliche Funktionen unterstützt, die auch Änderungen mit sich bringen, die in den nächsten Abschnitten beschrieben werden. Mit "Wubiuefi" werden dort die neuen Versionen dieses Projekts bezeichnet.
@@ -99,6 +100,14 @@ vermieden.
 
 Einige Distributionen/Versionen beinhalten das Paket [lupin-support](http://packages.ubuntu.com/lupin-support) nicht auf der ISO. Das Paket wird hauptsächlich dafür gebraucht, um den Bootlader auf die Wubidisk(s) umzuleiten. Wubiuefi ergänzt dieses Paket, wenn es nicht auf der ISO enthalten ist, um Probleme bei Offline-Installationen zu vermeiden.       
 
+### 30GB+
+
+Wubiuefi stellt eine Installationsgröße größer als 30GB zur Verfügung. Installationsgrößen sind wählbar in 1GB Schritten bis 32GB. Größen über 32GB sind 64GB, 128GB, 256GB und 512GB. Aber es ist möglich auch andere Größen mit Parameter `--size` anzulegen. z.B.
+
+`wubi1704r322.exe --size=120000`
+
+legt eine Installationsgröße von 120GB für wubi1704r322.exe fest.
+
 ### Verschiedene Distros/Versionen
 
 In vielen Fällen ist es sehr hilfreich Desktop-Umgebungen für eine bestimmte Distribution und einer bestimmten Version auszuwählen. So ist es möglich, eine bestehende lokale ISO oder DVD zu überprüfen und die passende Distribution und Version herunterzuladen, falls nötig.
@@ -116,11 +125,3 @@ casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squa
 md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Zusätzlich benötigt Wubiuefi kompatible Versionen einiger Pakete, damit eine Installation funktioniert. Vor allem bezieht sich das auf [ubiquity](http://packages.ubuntu.com/ubiquity).
-
-### 30GB+
-
-Wubiuefi stellt eine Installationsgröße größer als 30GB zur Verfügung. Installationsgrößen sind wählbar in 1GB Schritten bis 32GB. Größen über 32GB sind 64GB, 128GB, 256GB und 512GB. Aber es ist möglich auch andere Größen mit Parameter `--size` anzulegen. z.B.
-
-`wubi1704r322.exe --size=120000`
-
-legt eine Installationsgröße von 120GB für wubi1704r322.exe fest.
