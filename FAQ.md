@@ -46,11 +46,11 @@ Note: Wubiuefi uses the 64 bit version by default if the CPU supports it - even 
 
 ### How can I run Wubiuefi ?
 
-In most cases, it is only necessary to double-click on the downloaded Wubiuefi exe file to get the figure below where you can select everything you want: 
+In most cases, it is only necessary to double-click on the downloaded Wubiuefi exe file to get the windows shown in the figure below where you can select everything you want: 
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Select.png)
 
-But there are sometimes exceptions. e.g. You want to [use a pre-downloaded ISO file](#faq#how-can-i-use-a-pre-downloaded-iso-file-) or to pre-select options [with parameters](#faq#how-can-i-run-wubiuefi-with-parameters-).
+But there are sometimes exceptions. e.g. You want to [use a pre-downloaded ISO file](#how-can-i-use-a-pre-downloaded-iso-file-) or to pre-select options [with parameters](#how-can-i-run-wubiuefi-with-parameters-).
   
 ### How can I use a pre-downloaded ISO file ?
 
@@ -59,7 +59,7 @@ But there are sometimes exceptions. e.g. You want to [use a pre-downloaded ISO f
  * root directory of Windows drives e.g. `D:\`
  * Windows desktop 
 
-Note: Wubiuefi pre-selects the desktop environment for the ISO file. e.g. "Wubiuefi" in the figure below: 
+Note: Wubiuefi pre-selects the desktop environment for the ISO file. e.g. `Wubi EFI` in the figure below: 
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Preselect.png)
 
