@@ -46,7 +46,7 @@ Note: Wubiuefi uses the 64 bit version by default if the CPU supports it - even 
 
 ### How can I run Wubiuefi ?
 
-In most cases, it is only necessary to double-click on the downloaded Wubiuefi exe file to get the windows shown in the figure below where you can select everything you want: 
+In most cases, it is only necessary to double-click on the downloaded Wubiuefi exe file to get the window shown in the figure below where you can select everything you want: 
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Select.png)
 
@@ -112,4 +112,19 @@ The logs are in the Windows Temp folder. A shortcut for the Windows Temp folder 
 
 Note: The log is available after running Wubiuefi. Logging starts even before Wubiuefi window appears. 
 Wubiuefi appends new logs to existing log files. If Wubiuefi uninstalls a previous installed version 
-it runs the uninstaller of the previous used installer. i.e. the uninstaller also writes to previous log file. 
+it runs the uninstaller of the previous used installer. i.e. the uninstaller also writes to previous log file.
+
+### What does happen after pressing install ?
+
+If there is no matching ISO file or DVD, Wubiuefi downloads it from the web. Wubiuefi uses bittorrent downloader by default. If download speed is low, it is helpful to disable bittorrent downloader by using [parameters](#how-can-i-run-wubiuefi-with-parameters-) (argument `--nobittorrent`). 
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Download.png)
+
+If there is a matching ISO file or DVD, Wubiuefi copies it to the ubuntu folder of the installation drive:
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Copy.png)
+
+When Wubiuefi has finished installing on Windows side, the following window appears:
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Restart.png)  
+
