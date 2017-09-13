@@ -136,5 +136,12 @@ The Ubuntu entry is in UEFI boot menu (see [UEFI](#wiki#uefi)). Unfortunately, t
 
 In most cases, it is possible to get the UEFI boot menu by pressing a key immediately after powering on. e.g. <kbd>F12</kbd>. But the keys depend also on used UEFI firmware. In most cases the computer manufacturers provides a manual on their website. 
 
-It is also often possible to change or run the UEFI boot menu from [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-). Additionally, there are also programs like [EasyUEFI](http://www.easyuefi.com/index-us.html) which can manage UEFI menu from Windows. 
+It is also often possible to change or run the UEFI boot menu from [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-). Additionally, there are programs like [EasyUEFI](http://www.easyuefi.com/index-us.html) which can manage UEFI menu from Windows.
 
+### What happens if blue screen with "Access Denied" error appears ?
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Error.png)
+
+[Secure Boot](#wiki#secure-boot) is enabled and boot loader is signed by an unknown signature. So either disable Secure Boot in [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-) or [import the key](https://github.com/hakuna-m/wubiuefi/wiki/MOKManager#import-a-mok) for the signature to get a known signature.
+
+  
