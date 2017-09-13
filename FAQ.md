@@ -114,7 +114,7 @@ Note: The log is available after running Wubiuefi. Logging starts even before Wu
 Wubiuefi appends new logs to existing log files. If Wubiuefi uninstalls a previous installed version 
 it runs the uninstaller of the previous used installer. i.e. the uninstaller also writes to previous log file.
 
-### What does happen after pressing install ?
+### What does happen after pressing <kbd>Install</kbd> ?
 
 If there is no matching ISO file or DVD, Wubiuefi downloads it from the web. Wubiuefi uses bittorrent downloader by default. If download speed is low, it is helpful to disable bittorrent downloader by using [parameters](#how-can-i-run-wubiuefi-with-parameters-) (argument `--nobittorrent`). 
 
@@ -127,4 +127,14 @@ If there is a matching ISO file or DVD, Wubiuefi copies it to the ubuntu folder 
 When Wubiuefi has finished installing on Windows side, the following window appears:
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Restart.png)  
+
+### Where is my Ubuntu entry in Windows Boot Manager for UEFI ?
+
+The Ubuntu entry is in UEFI boot menu (see [UEFI](#wiki#uefi)). Unfortunately, there are a lot of different UEFI boot menus depending on used UEFI firmware. e.g.    
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-BootManager-EFI.png)  
+
+In most cases, it is possible to get the UEFI boot menu by pressing a key immediately after powering on. e.g. <kbd>F12</kbd>. But the keys depend also on used UEFI firmware. In most cases the computer manufacturers provides a manual on their website. 
+
+It is also often possible to change or run the UEFI boot menu from [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-). Additionally, there are also programs like [EasyUEFI](http://www.easyuefi.com/index-us.html) which can manage UEFI menu from Windows. 
 
