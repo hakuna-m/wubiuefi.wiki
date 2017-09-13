@@ -144,4 +144,24 @@ It is also often possible to change or run the UEFI boot menu from [UEFI firmwar
 
 [Secure Boot](#wiki#secure-boot) is enabled and boot loader is signed by an unknown signature. So either disable Secure Boot in [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-) or [import the key](https://github.com/hakuna-m/wubiuefi/wiki/MOKManager#import-a-mok) for the signature to get a known signature.
 
-  
+### How can I set boot options ?
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-ESC.png)
+
+If the message above appears, you can press <kbd>ESC</kbd> to get an additional menu:
+
+![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-ESC-Menu.png)
+
+The existing menu entries are:
+
+mode|boot options|description
+---|---|---
+Normal mode|quiet splash|default mode with splash screen
+PAE mode|quiet splash forcepae|workaround for computers with older Pentium M and Celeron M processors
+Safe graphic mode|debug debug-ubiquity xforcevesa|sets very low graphics mode as workaround for graphics issues
+Intel graphics workarounds|debug debug-ubiquity i915.modeset=0|workaround for black screen with Intel graphics
+ACPI workarounds|debug debug-ubiquity acpi=off noapic nolapic|workaround for [ACPI](https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface) issues
+Verbose mode|debug debug-ubiquity|workaround for Kubuntu or hanging splash screen
+Demo mode|quiet splash|runs live environment from ISO without installation. Note: It is the original live environment of the ISO without Wubiuefi configuration.  
+
+Additionally, it is possible to change boot options by pressing <kbd>e</kbd> in the line of the menu entry. After editing you can boot with <kbd>F10</kbd>.
