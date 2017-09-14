@@ -108,9 +108,7 @@ argument|description
 
 The logs are in the Windows Temp folder. A shortcut for the Windows Temp folder is `%temp%`. The name of the Wubiuefi log depends on the Wubiuefi release. It is e.g. `wubi-16.04.3-rev322.log` .The full path name is something like `C:\Users\YourWindowsName\AppData\Local\Temp\wubi-16.04.3-rev322.log` . 
 
-Note: The log is available after running Wubiuefi. Logging starts even before Wubiuefi window appears. 
-Wubiuefi appends new logs to existing log files. If Wubiuefi uninstalls a previous installed version 
-it runs the uninstaller of the previous used installer. i.e. the uninstaller also writes to previous log file.
+Note: The log is available after running Wubiuefi. Logging starts even before Wubiuefi window appears. Wubiuefi appends new logs to existing log files. If Wubiuefi uninstalls a previous installed version it runs the uninstaller of the previous used installer. i.e. the uninstaller also writes to previous log file.
 
 ### What does happen after pressing <kbd>Install</kbd> ?
 
@@ -128,7 +126,7 @@ When Wubiuefi has finished installing on Windows side, the following window appe
 
 ### Where is my Ubuntu entry in Windows Boot Manager for UEFI ?
 
-The Ubuntu entry is in UEFI boot menu (see [UEFI](#wiki#uefi)). Unfortunately, there are a lot of different UEFI boot menus depending on used UEFI firmware. e.g.    
+The Ubuntu entry is in UEFI boot menu (see [UEFI](home#uefi)). Unfortunately, there are a lot of different UEFI boot menus depending on used UEFI firmware. e.g.    
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-BootManager-EFI.png)  
 
