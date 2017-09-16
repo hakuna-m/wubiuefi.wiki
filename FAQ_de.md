@@ -135,7 +135,7 @@ In den meisten Fällen ist es möglich das UEFI-Bootmenü zu erhalten, indem ein
 
 Es ist ebenfalls oft möglich das UEFI-Bootmenü über die [UEFI-Firmareeinstellungen](#wie-kann-ich-die-uefi-firmwareeinstellungen-von-windows-aus-%C3%A4ndern-) zu ändern. Zusätzlich gibt es Programme wie [EasyUEFI](http://www.easyuefi.com/index-us.html), die das UEFI-Menü von Windows aus ändern können.
 
-### Was passiert, wenn einer blauer Bildschirm mit einem "Access Denied" Fehler erscheint ?
+### Weshalb erscheint ein blauer Bildschirm mit einem "Access Denied" Fehler ?
 
 ![](images/MOK-Error.png)
 
