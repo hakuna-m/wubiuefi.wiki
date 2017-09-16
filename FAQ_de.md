@@ -14,7 +14,7 @@ Windows 8(.1) und 10 werden von Wubiuefi unterstützt, aber wahrscheinlich sind 
 
 Hinweis: Sicherer Startzustand = Secure Boot
 
-### Wie kann ich die UEFI Firmware Einstellungen von Windows aus ändern ?
+### Wie kann ich die UEFI Firmwareeinstellungen von Windows aus ändern ?
 
  * **Herunterfahren / Neu starten** Menü finden
  * <kbd>Umschalt</kbd> drücken + auf **Neu starten** klicken
@@ -133,7 +133,7 @@ Der Ubuntu-Eintrag ist im UEFI-Bootmenü (s. [UEFI](home_de#uefi)). Leider gibt 
 
 In den meisten Fällen ist es möglich das UEFI-Bootmenü zu erhalten, indem eine Taste unmittelbar nach dem Einschalten gedrückt wird. z.B. <kbd>F12</kbd>. Aber die Tasten sind abhängig von der verwendeten UEFI-Firmware. In den meisten Fällen bieten die Computerhersteller Anleitungen auf ihrer Webseite an. 
 
-Es ist ebenfalls oft möglich das UEFI-Bootmenü über die [UEFI-Firmareeinstellungen](#wie-kann-ich-die-uefi-firmware-einstellungen-von-windows-aus-%C3%A4ndern-) zu ändern. Zusätzlich gibt es Programme wie [EasyUEFI](http://www.easyuefi.com/index-us.html), die das UEFI-Menü von Windows aus ändern können.
+Es ist ebenfalls oft möglich das UEFI-Bootmenü über die [UEFI-Firmareeinstellungen](#wie-kann-ich-die-uefi-firmwareeinstellungen-von-windows-aus-%C3%A4ndern-) zu ändern. Zusätzlich gibt es Programme wie [EasyUEFI](http://www.easyuefi.com/index-us.html), die das UEFI-Menü von Windows aus ändern können.
 
 ### Was passiert, wenn einer blauer Bildschirm mit einem "Access Denied" Fehler erscheint ?
 
