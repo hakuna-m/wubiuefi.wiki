@@ -139,9 +139,9 @@ Es ist ebenfalls oft möglich das UEFI-Bootmenü über die [UEFI-Firmareeinstell
 
 ![](images/MOK-Error.png)
 
-[Secure Boot](home_de#secure-boot) ist aktiviert and der Bootloader besitzt eine unbekannte Signatur. Entweder sollte also Secure Boot in den [UEFI Firmwareeinstellungen](#how-can-i-change-uefi-firmware-settings-from-windows-) deaktiviert werden oder der [MOK-Schlüssel importiert werden](MOKManager_de#MOK-importieren), um eine bekannte Signatur zu erhalten.
+[Secure Boot](home_de#secure-boot) ist aktiviert and der Bootloader besitzt eine unbekannte Signatur. Entweder sollte also Secure Boot in den [UEFI Firmwareeinstellungen](#how-can-i-change-uefi-firmware-settings-from-windows-) deaktiviert werden oder der [MOK-Schlüssel importiert werden](MOKManager_de#importieren-eines-moks), um eine bekannte Signatur zu erhalten.
 
-### Wie kann ich Bootoptionen setzen ?
+### Wie kann ich Bootoptionen festlegen ?
 
 ![](images/Install-ESC.png)
 
