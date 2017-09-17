@@ -46,7 +46,7 @@ Note: Wubiuefi uses the 64 bit version by default if the CPU supports it - even 
 
 In most cases, it is only necessary to double-click on the downloaded Wubiuefi exe file to get the window shown in the figure below where you can select everything you want: 
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Select.png)
+![](images/Install-Select.png)
 
 But there are sometimes exceptions. e.g. You want to [use a pre-downloaded ISO file](#how-can-i-use-a-pre-downloaded-iso-file-) or to pre-select options [with parameters](#how-can-i-run-wubiuefi-with-parameters-).
   
@@ -59,7 +59,7 @@ But there are sometimes exceptions. e.g. You want to [use a pre-downloaded ISO f
 
 Note: Wubiuefi pre-selects the desktop environment for the ISO file. e.g. `Wubi EFI` in the figure below: 
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Preselect.png)
+![](images/Install-Preselect.png)
 
 ### How can I run Wubiuefi with parameters ?
 
@@ -114,39 +114,39 @@ Note: The log is available after running Wubiuefi. Logging starts even before Wu
 
 If there is no matching ISO file or DVD, Wubiuefi downloads it from the web. Wubiuefi uses bittorrent downloader by default. If download speed is low, it is helpful to disable bittorrent downloader by using [parameters](#how-can-i-run-wubiuefi-with-parameters-) (argument `--nobittorrent`). 
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Download.png)
+![](images/Install-Download.png)
 
 If there is a matching ISO file or DVD, Wubiuefi copies it to the ubuntu folder of the installation drive:
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Copy.png)
+![](images/Install-Copy.png)
 
 When Wubiuefi has finished installing on Windows side, the following window appears:
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-Restart.png)  
+![](images/Install-Restart.png)  
 
 ### Where is my Ubuntu entry in Windows Boot Manager for UEFI ?
 
 The Ubuntu entry is in UEFI boot menu (see [UEFI](home#uefi)). Unfortunately, there are a lot of different UEFI boot menus depending on used UEFI firmware. e.g.    
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-BootManager-EFI.png)  
+![](images/Install-BootManager-EFI.png)  
 
 In most cases, it is possible to get the UEFI boot menu by pressing a key immediately after powering on. e.g. <kbd>F12</kbd>. But the keys depend also on used UEFI firmware. In most cases the computer manufacturers provides a manual on their website. 
 
 It is also often possible to change or run the UEFI boot menu from [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-). Additionally, there are programs like [EasyUEFI](http://www.easyuefi.com/index-us.html) which can manage UEFI menu from Windows.
 
-### What happens if blue screen with "Access Denied" error appears ?
+### Why does a blue screen with "Access Denied" error appear ?
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Error.png)
+![](images/MOK-Error.png)
 
 [Secure Boot](#wiki#secure-boot) is enabled and boot loader is signed by an unknown signature. So either disable Secure Boot in [UEFI firmware settings](#how-can-i-change-uefi-firmware-settings-from-windows-) or [import the key](https://github.com/hakuna-m/wubiuefi/wiki/MOKManager#import-a-mok) for the signature to get a known signature.
 
 ### How can I set boot options ?
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-ESC.png)
+![](images/Install-ESC.png)
 
 If the message above appears, you can press <kbd>ESC</kbd> to get an additional menu:
 
-![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/Install-ESC-Menu.png)
+![](images/Install-ESC-Menu.png)
 
 The existing menu entries are:
 
