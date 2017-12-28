@@ -157,6 +157,7 @@ Normal mode|quiet splash|Standardmodus mit Startbildschirm
 PAE mode|quiet splash forcepae|Problembehebung für Computer mit älteren Pentium M und Celeron M Prozessoren
 Safe graphic mode|debug debug-ubiquity xforcevesa|aktiviert einen sehr niedierigen Grafikmodus als Workaround für Grafikprobleme
 Intel graphics workarounds|debug debug-ubiquity i915.modeset=0|Workaround für einen schwarzen Bildschirm mit Intel-Grafik
+Nvidia graphics workarounds|debug debug-ubiquity nouveau.modeset=0|Workaround für einen schwarzen Bildschirm mit Nvidia-Grafik
 ACPI workarounds|debug debug-ubiquity acpi=off noapic nolapic|Workaround für [ACPI](https://de.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface)-Probleme
 Verbose mode|debug debug-ubiquity|Workaround für Kubuntu oder wenn der Startbildschirm einfriert
 Demo mode|quiet splash|führt eine Live-Umgebung von der ISO ohne Installation aus. Hinweis: Es ist die Original-Live-Umgebung der ISO ohne Wubiuefi-Konfiguration.  
