@@ -12,6 +12,8 @@ Ein MOK (Machine Owner Key) ist ein Schlüssel, der zum Signieren von UEFI-Bootl
 
 `OK` mit `Eingabe`-Taste bestätigen.
 
+Hinweis: Die Fehlermeldung neuerer Version ist **Verfication failed: (0x1A) Security Violation** 
+
 * Die "MOK-Verwaltung" ausführen
  
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Shim-UEFI.png)
@@ -38,3 +40,5 @@ Hinweis: `../` dient zum Rücksprung zum vorherigen Bildschirm.
 * Mit dem Booten fortsetzen
 
 ![](https://raw.githubusercontent.com/wiki/hakuna-m/wubiuefi/images/MOK-Perform-Continue.png)
+
+Hinweis: In neueren Versionen wurde **Continue boot** durch **Reboot** ersetzt.
