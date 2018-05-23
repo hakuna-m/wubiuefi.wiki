@@ -3,6 +3,10 @@
 ### What about Windows 8(.1) and 10 ?
 
 Windows 8(.1) and 10 are supported by Wubiuefi but probably they are installed in [UEFI](home#uefi) mode with [Secure Boot](home#secure-boot). i.e. the Windows Boot Manager for UEFI is installed which needs a different boot method.    
+
+### Does Wubiuefi work also without UEFI ?
+
+Yes, it does. If Windows is not installed in UEFI mode, Wubiuefi uses the boot method of the [original Wubi](https://launchpad.net/wubi).
  
 ### How can I check in Windows if Windows is installed in UEFI mode with Secure Boot ?
 
