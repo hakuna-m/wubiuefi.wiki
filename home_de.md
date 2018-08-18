@@ -16,8 +16,7 @@ Das wird natürlich alles von Ubuntu-Fans nicht empfohlen, aber es passieren auc
 [Wubiversion](https://github.com/hakuna-m/wubiuefi/releases)|[Ubuntuversion](http://releases.ubuntu.com)|Zusätzliche Unterstützung für neue Windows-Versionen|Zusätzlich unterstützte Distros im Vergleich zur [offiziellen Entwicklung](http://bazaar.launchpad.net/~ubuntu-installer/wubi/trunk/view/head:/data/isolist.ini)
 ---|---|---|---
 [14045r310](https://github.com/hakuna-m/wubiuefi/releases/tag/14045r310)|[14.04.5 LTS](http://releases.ubuntu.com/14.04.5)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/14.04.5/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/14.04.5/release), [Ubuntu MATE](https://ubuntu-mate.org/trusty), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/14.04.5/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
-[16043r325](https://github.com/hakuna-m/wubiuefi/releases/tag/16043r325)|[16.04.3 LTS](http://releases.ubuntu.com/16.04.3)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.3/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.3/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.3/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.3/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen) inkl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
-[16044r329](https://github.com/hakuna-m/wubiuefi/releases/tag/16044r329)|[16.04.4 LTS](http://releases.ubuntu.com/16.04.4)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.4/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.4/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.4/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.4/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen) inkl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
+[16045r333](https://github.com/hakuna-m/wubiuefi/releases/tag/16045r333)|[16.04.5 LTS](http://releases.ubuntu.com/16.04.5)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/16.04.5/release), [Ubuntu GNOME](http://cdimage.ubuntu.com/ubuntu-gnome/releases/16.04.5/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/16.04.5/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/16.04.5/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen) inkl. [Budgie-Remix](https://sourceforge.net/projects/budgie-remix/files)
 [18041r332](https://github.com/hakuna-m/wubiuefi/releases/tag/1804r332)|[18.04.1 LTS](http://releases.ubuntu.com/18.04.1)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Schnellstart und Ruhezustand](#schnellstart-und-ruhezustand), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb) | [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/18.04.1/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/18.04.1/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/18.04.1/release), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/releases/18.04.1/release), [verschiedene Distros/Versionen](#verschiedene-distrosversionen)
 
  
@@ -117,12 +116,12 @@ Aber auf der anderen Seite ist es auch hilfreich, allgemeine Wubiuefi-Konfigurat
 
 Daher stellt Wubiuefi Wubi-Desktop-Umgebungen zur Verfügung, die keine Distronamen oder Versionsnummern prüfen. Weiterhin werden aber benötigte Dateien geprüft - wie in der folgenden Tabelle dargestellt:
 
-Wubi | Wubi EFI | Wubi MD5 | Wubi gz | Wubi SHA256
----|---|---|---|---
-.disk/info | .disk/info | .disk/info | .disk/info | .disk/info
-casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz | casper/vmlinuz
-casper/initrd.lz | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | casper/initrd.lz
-casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
-md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
+Wubi | Wubi lz | Wubi EFI | Wubi MD5 | Wubi gz | Wubi SHA256
+---|---|---|---|---|---
+.disk/info | .disk/info | .disk/info | .disk/info | .disk/info | .disk/info
+casper/vmlinuz | casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz | casper/vmlinuz
+casper/initrd, casper/initrd.lz | **casper/initrd.lz** | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | casper/initrd.lz
+casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
+md5sum.txt | md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
 
 Zusätzlich benötigt Wubiuefi kompatible Versionen einiger Pakete, damit eine Installation funktioniert. Vor allem bezieht sich das auf [ubiquity](http://packages.ubuntu.com/ubiquity).
