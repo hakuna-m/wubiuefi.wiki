@@ -20,7 +20,6 @@ All these workarounds are not recommended by Ubuntu fans but some things happen 
 [2004r339](https://github.com/hakuna-m/wubiuefi/releases/tag/2004r339)|[20.04 LTS](http://releases.ubuntu.com/20.04)|[UEFI](#uefi), [UEFI32](#uefi32), [Secure Boot](#secure-boot), [Fast Startup and Hibernate](#fast-startup-and-hibernate), [Parted 3.2](#parted-32), [eMMC](#emmc), [NVMe](#nvme), [Lupin-support](#lupin-support), [30GB+](#30gb)| [Xubuntu](http://cdimage.ubuntu.com/xubuntu/releases/20.04/release), [Ubuntu MATE](http://cdimage.ubuntu.com/ubuntu-mate/releases/20.04/release), [Ubuntu Kylin](http://cdimage.ubuntu.com/ubuntukylin/releases/20.04/release), [Ubuntu Budgie](http://cdimage.ubuntu.com/ubuntu-budgie/releases/20.04/release), [various distros/versions](#various-distrosversions)
 
 
-
 If you use these new Wubi versions you can still follow [official Wubi Guide](https://wiki.ubuntu.com/WubiGuide). But there are some new features which are described in our [frequently asked questions](FAQ) and in the following chapters. In these chapters we use Wubiuefi as a synonym for the new Wubi versions of this project.
 
 ### UEFI
@@ -114,7 +113,7 @@ In a lot of cases it is very helpful to select desktop environments for a specif
 So it is possible to check an existing local ISO or DVD and to download the matching distro and version if needed.
 
 But on the other hand, it is also helpful to have general Wubiuefi configurations for the [latest development release](http://cdimage.ubuntu.com/daily-live/current), 
-[older supported LTS releases](http://releases.ubuntu.com/xenic) or a customized Ubuntu based distro. 
+[older supported LTS releases](http://releases.ubuntu.com/xenial) or a customized Ubuntu based distro. 
 
 Therefore, Wubiuefi provides Wubi desktop environments which do not check a specific distro name or version number.
 But they still check required files as shown in the following table:
