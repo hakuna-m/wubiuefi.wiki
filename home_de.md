@@ -116,12 +116,12 @@ Aber auf der anderen Seite ist es auch hilfreich, allgemeine Wubiuefi-Konfigurat
 
 Daher stellt Wubiuefi Wubi-Desktop-Umgebungen zur Verfügung, die keine Distronamen oder Versionsnummern prüfen. Weiterhin werden aber benötigte Dateien geprüft - wie in der folgenden Tabelle dargestellt:
 
-Wubi | Wubi lz | Wubi EFI | Wubi MD5 | Wubi gz | Wubi SHA256
----|---|---|---|---|---
-.disk/info | .disk/info | .disk/info | .disk/info | .disk/info | .disk/info
-casper/vmlinuz | casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz | casper/vmlinuz
-casper/initrd, casper/initrd.lz | **casper/initrd.lz** | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | casper/initrd.lz
-casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs
-md5sum.txt | md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS**
+Wubi | Wubi lz | Wubi EFI | Wubi MD5 | Wubi gz | Wubi SHA256 | Wubi lz4
+---|---|---|---|---|---|---
+.disk/info | .disk/info | .disk/info | .disk/info | .disk/info | .disk/info | .disk/info
+casper/vmlinuz | casper/vmlinuz | **casper/vmlinuz.efi** | casper/vmlinuz | casper/vmlinuz | casper/vmlinuz | casper/vmlinuz
+casper/initrd, casper/initrd.lz | **casper/initrd.lz** | casper/initrd.lz | casper/initrd.lz | **casper/initrd.gz** | casper/initrd.lz | **casper/initrd.lz4**
+casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs | casper/filesystem.squashfs  | casper/filesystem.squashfs
+md5sum.txt | md5sum.txt | md5sum.txt | **MD5SUMS** | md5sum.txt | **SHA256SUMS** | md5sum.txt
 
 Zusätzlich benötigt Wubiuefi kompatible Versionen einiger Pakete, damit eine Installation funktioniert. Vor allem bezieht sich das auf [ubiquity](http://packages.ubuntu.com/ubiquity).
